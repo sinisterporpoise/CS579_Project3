@@ -1,0 +1,31 @@
+.container { display: inline-grid;
+			 grid-template-columns: 1fr 1fr;
+			 grid-template-rows: 1fr 1fr;
+ }
+
+ .header { 
+ 		   grid-column: 1 / span 2;
+ 		   background-color: royalblue;
+ 		   color: white;
+ 		   text-align: center;
+ 		   font-family: 'Arial', sans-serif;
+ 		   font-size: 48pt;
+
+  }
+
+  .expressinfo {
+  	text-align: left;
+  	font-family: "Arial", sans-serif;
+  	font-size: 14pt;
+  	background-color: turquoise;
+  	padding: 1em;
+  }
+
+  .middleware {
+  	text-alignt: left;
+  	font-family: "Times New Roman", serif;
+  	font-size: 48pt;
+  	background-color: beige;
+
+  }
+
